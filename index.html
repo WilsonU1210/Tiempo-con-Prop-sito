@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+    <meta name="description" content="Organiza tus 1.440 minutos diarios con intención" />
+    <title>Tiempo con Propósito</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">⏳</span>
+          <div><strong>Tiempo con Propósito</strong><small>Tu semana, con intención</small></div>
+        </div>
+        <nav class="navigation" aria-label="Navegación principal">
+          <a class="nav-link active" href="#inicio"><span>◈</span> Inicio</a>
+          <a class="nav-link" href="#presupuesto"><span>◷</span> Presupuesto diario</a>
+          <a class="nav-link" href="#prioridades"><span>◎</span> Prioridades</a>
+          <a class="nav-link" href="#registro"><span>＋</span> Registro y agenda</a>
+          <a class="nav-link" href="#auditoria"><span>◉</span> Auditoría</a>
+          <a class="nav-link" href="#revision"><span>▤</span> Revisión semanal</a>
+        </nav>
+        <blockquote class="sidebar-note">“No se trata de hacer más, sino de dedicar tiempo a lo que importa.”</blockquote>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header">
+          <div><p class="eyebrow">Tu espacio de enfoque</p><h1>Hola, Valentina 👋</h1><p class="subtitle">Un vistazo a tu tiempo y tus objetivos de esta semana.</p></div>
+          <div class="avatar" aria-label="Usuario Valentina Rojas">VR</div>
+        </header>
+
+        <section id="inicio" class="kpi-grid" aria-label="Resumen semanal">
+          <article class="card kpi"><p class="muted">Tiempo disponible hoy</p><p class="metric">600 <small>min</small></p><span class="pill">Después de compromisos</span></article>
+          <article class="card kpi"><p class="muted">Prioridades activas</p><p class="metric">3 <small>/ 4</small></p><span class="pill pill-orange">Enfoca tu semana</span></article>
+          <article class="card kpi"><p class="muted">Actividades registradas</p><p class="metric">3 <small>esta semana</small></p><span class="pill">Registro actualizado</span></article>
+          <article class="card kpi"><p class="muted">Tiempo planeado</p><p class="metric">5.0 <small>h</small></p><span class="pill">Plan semanal</span></article>
+        </section>
+
+        <section class="content-grid">
+          <article id="presupuesto" class="card">
+            <h2>Distribución de tu semana</h2>
+            <div class="bar-row"><span>Estudio</span><div class="progress"><div class="fill chart-1" style="width:70%"></div></div><strong>35%</strong></div>
+            <div class="bar-row"><span>Trabajo</span><div class="progress"><div class="fill chart-2" style="width:50%"></div></div><strong>25%</strong></div>
+            <div class="bar-row"><span>Descanso</span><div class="progress"><div class="fill chart-3" style="width:40%"></div></div><strong>20%</strong></div>
+            <div class="bar-row"><span>Personal</span><div class="progress"><div class="fill chart-4" style="width:24%"></div></div><strong>12%</strong></div>
+            <div class="bar-row"><span>Otros</span><div class="progress"><div class="fill chart-5" style="width:16%"></div></div><strong>8%</strong></div>
+            <p class="muted small">Datos ilustrativos para la versión estática.</p>
+          </article>
+
+          <article id="prioridades" class="card">
+            <div class="card-heading"><h2>Prioridades de la semana</h2><span class="pill pill-orange">Ver todas</span></div>
+            <div class="items">
+              <div class="list-item"><div><strong>Entregar proyecto de UX</strong><small>Objetivo: 6.0 horas</small></div><span class="pill">Alta</span></div>
+              <div class="list-item"><div><strong>Preparar parcial de cálculo</strong><small>Objetivo: 5.0 horas</small></div><span class="pill pill-orange">Alta</span></div>
+              <div class="list-item"><div><strong>Retomar actividad física</strong><small>Objetivo: 3.0 horas</small></div><span class="pill">Media</span></div>
+            </div>
+          </article>
+
+          <article id="registro" class="card">
+            <h2>Agenda de hoy</h2>
+            <form class="activity-form">
+              <label for="activity-name">Nombre de actividad</label>
+              <input id="activity-name" type="text" placeholder="Ej: Estudiar programación" />
+
+              <div class="form-grid">
+                <div>
+                  <label for="activity-date">Fecha</label>
+                  <input id="activity-date" type="date" />
+                </div>
+                <div>
+                  <label for="activity-category">Categoría</label>
+                  <select id="activity-category">
+                    <option>Estudio</option>
+                    <option>Trabajo</option>
+                    <option>Personal</option>
+                    <option>Descanso</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="button" class="primary-button">Guardar actividad</button>
+            </form>
+
+            <h3>Actividades registradas</h3>
+            <div class="items">
+              <div class="list-item"><div><strong>08:00 — Clase de cálculo</strong><small>Estudio · 2.0 h</small></div><span class="tag">Prioridad</span></div>
+              <div class="list-item"><div><strong>13:00 — Turno laboral</strong><small>Trabajo · 4.0 h</small></div><span class="tag">Planeado</span></div>
+              <div class="list-item"><div><strong>18:30 — Repaso del parcial</strong><small>Estudio · 1.0 h</small></div><span class="tag">Prioridad</span></div>
+            </div>
+          </article>
+
+          <article id="auditoria" class="card">
+            <h2>Auditoría de tiempo</h2>
+            <p class="muted">Evalúa qué actividades conservar, reducir o eliminar.</p>
+            <div class="items">
+              <div class="list-item"><div><strong>Redes sociales</strong><small>Actual: 90 min/día</small></div><span class="tag">Reducir</span></div>
+              <div class="list-item"><div><strong>Traslados improductivos</strong><small>Actual: 45 min/día</small></div><span class="tag">Eliminar</span></div>
+            </div>
+          </article>
+
+          <article id="revision" class="card content-span">
+            <h2>Revisión semanal</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Prioridad</th>
+                    <th>Planeado</th>
+                    <th>Ejecutado</th>
+                    <th>Lectura</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Proyecto UX</td><td>360 min</td><td>300 min</td><td>Pendiente</td></tr>
+                  <tr><td>Parcial de cálculo</td><td>300 min</td><td>330 min</td><td>Sobre plan</td></tr>
+                  <tr><td>Actividad física</td><td>180 min</td><td>120 min</td><td>Ajustar</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <label for="weekly-reflection">¿Qué aprendiste esta semana?</label>
+            <textarea id="weekly-reflection" rows="4" placeholder="Escribe aquí…"></textarea>
+            <p class="muted">Reserva tiempo para descansar. Tu agenda debe ser realista y sostenible.</p>
+            <a class="primary-button" href="#registro">＋ Registrar actividad</a>
+          </article>
+        </section>
+        <footer>Tiempo con Propósito · Versión estática</footer>
+      </main>
+    </div>
+  </body>
+</html>
